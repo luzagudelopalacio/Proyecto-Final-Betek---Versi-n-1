@@ -1,0 +1,55 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/146.0.0.0 Safari/537.36" version="29.6.4">
+  <diagram name="Página-1" id="0gOTqXlkfududl2cwJ-H">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="FP4GQ7BMMiNwi70x3i6U-1" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#d5e8d4;strokeColor=#82b366;fillStyle=solid;direction=west;gradientDirection=north;shadow=1;size=20;pointerEvents=1;" value="&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;Limpieza de los datos&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="160" width="140" x="400" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="FP4GQ7BMMiNwi70x3i6U-2" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#d5e8d4;strokeColor=#82b366;fillStyle=solid;direction=west;gradientDirection=north;shadow=1;size=20;pointerEvents=1;" value="&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;Búsqueda de la BD más recientes en IDEAM, cultivo de papa en Boyacá&lt;/font&gt;&lt;/font&gt;&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="160" width="140" x="230" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="FP4GQ7BMMiNwi70x3i6U-3" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#d5e8d4;strokeColor=#82b366;fillStyle=solid;direction=west;gradientDirection=north;shadow=1;size=20;pointerEvents=1;" value="&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;&lt;font dir=&quot;auto&quot; style=&quot;vertical-align: inherit;&quot;&gt;Diagrama ER y Modelo Relacional&lt;/font&gt;&lt;/font&gt;" vertex="1">
+          <mxGeometry height="160" width="140" x="60" y="110" as="geometry" />
+        </mxCell>
+        <mxCell id="FP4GQ7BMMiNwi70x3i6U-4" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#d5e8d4;strokeColor=#82b366;fillStyle=solid;direction=west;gradientDirection=north;shadow=1;size=20;pointerEvents=1;" value="Construir preguntas de negocio" vertex="1">
+          <mxGeometry height="160" width="140" x="60" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="FP4GQ7BMMiNwi70x3i6U-5" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#d5e8d4;strokeColor=#82b366;fillStyle=solid;direction=west;gradientDirection=north;shadow=1;size=20;pointerEvents=1;" value="Definir variables y sus combinaciones para escenario agroclimático&amp;nbsp;" vertex="1">
+          <mxGeometry height="160" width="140" x="220" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="FP4GQ7BMMiNwi70x3i6U-6" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#d5e8d4;strokeColor=#82b366;fillStyle=solid;direction=west;gradientDirection=north;shadow=1;size=20;pointerEvents=1;" value="Describir los datos y primeras observaciones" vertex="1">
+          <mxGeometry height="160" width="140" x="220" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="FP4GQ7BMMiNwi70x3i6U-7" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#d5e8d4;strokeColor=#82b366;fillStyle=solid;direction=west;gradientDirection=north;shadow=1;size=20;pointerEvents=1;" value="Tarea 5: Construir dashboard en PowerBI" vertex="1">
+          <mxGeometry height="160" width="140" x="570" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="FP4GQ7BMMiNwi70x3i6U-8" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#d5e8d4;strokeColor=#82b366;fillStyle=solid;direction=west;gradientDirection=north;shadow=1;size=20;pointerEvents=1;" value="Preparar presentación de los datos" vertex="1">
+          <mxGeometry height="160" width="140" x="400" y="280" as="geometry" />
+        </mxCell>
+        <mxCell id="FP4GQ7BMMiNwi70x3i6U-9" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#d5e8d4;strokeColor=#82b366;fillStyle=solid;direction=west;gradientDirection=north;shadow=1;size=20;pointerEvents=1;" value="Construir DB en Power BI" vertex="1">
+          <mxGeometry height="160" width="140" x="400" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="FP4GQ7BMMiNwi70x3i6U-10" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#d5e8d4;strokeColor=#82b366;fillStyle=solid;direction=west;gradientDirection=north;shadow=1;size=20;pointerEvents=1;" value="Subir bases de datos a workbench para hacer primera exploración de datos y de preguntas de negocio" vertex="1">
+          <mxGeometry height="160" width="140" x="60" y="470" as="geometry" />
+        </mxCell>
+        <mxCell id="FP4GQ7BMMiNwi70x3i6U-11" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#d5e8d4;strokeColor=#82b366;fillStyle=solid;direction=west;gradientDirection=north;shadow=1;size=20;pointerEvents=1;" value="Tarea 5.1: Elegir tipos de grafica para pregunta de negocio 1" vertex="1">
+          <mxGeometry height="160" width="140" x="620" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="FP4GQ7BMMiNwi70x3i6U-12" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#d5e8d4;strokeColor=#82b366;fillStyle=solid;direction=west;gradientDirection=north;shadow=1;size=20;pointerEvents=1;" value="5.2. Elegir tipos de grafica para pregunta de negocio 2&amp;nbsp;" vertex="1">
+          <mxGeometry height="160" width="140" x="620" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="FP4GQ7BMMiNwi70x3i6U-13" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=center;verticalAlign=middle;rounded=0;" value="&lt;span style=&quot;font-size: 32px;&quot;&gt;Grupo 7&lt;/span&gt;" vertex="1">
+          <mxGeometry height="30" width="140" x="50" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="FP4GQ7BMMiNwi70x3i6U-14" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#d5e8d4;strokeColor=#82b366;fillStyle=solid;direction=west;gradientDirection=north;shadow=1;size=20;pointerEvents=1;" value="Narrar/Describir las observaciones encontradas con las preguntas de negocio" vertex="1">
+          <mxGeometry height="160" width="140" x="60" y="650" as="geometry" />
+        </mxCell>
+        <mxCell id="FP4GQ7BMMiNwi70x3i6U-15" parent="1" style="shape=note;whiteSpace=wrap;html=1;backgroundOutline=1;darkOpacity=0.05;fillColor=#d5e8d4;strokeColor=#82b366;fillStyle=solid;direction=west;gradientDirection=north;shadow=1;size=20;pointerEvents=1;" value="Crear base de datos sintética de productores y predios" vertex="1">
+          <mxGeometry height="160" width="140" x="230" y="650" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
